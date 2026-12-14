@@ -8,6 +8,16 @@
 >
 > این پروژه یک **نمونه‌کد آموزشی** از آتیلا (AtillAI) روی **دادهٔ مصنوعیِ تولیدشده در کد** است؛ بیمار واقعی یا اندازه‌گیری واقعی در کار نیست. برای تشخیص، غربالگری یا تصمیم درمانی استفاده نکنید و اعداد آن شواهد بالینی نیستند. برچسب `SYNTHETIC` و این هشدار در فایل داده، خروجی خط فرمان، گزارش، کارت مدل و رابط وب آمده است.
 
+![Measured held-out results on synthetic data: calibration plot, sensitivity/specificity threshold trade-off, and standardised coefficients](docs/assets/results.svg)
+
+![Architecture: synthetic cohort, stratified split, train-only standardisation, logistic regression, evaluation, and audit/report guardrails](docs/assets/architecture.svg)
+
+*Figures are generated from a real run on **synthetic** data
+(`run_pipeline(n=800, seed=42)`, test ROC AUC 0.755) by
+[`scripts/make_figures.py`](scripts/make_figures.py) — regenerate with
+`pip install -e ".[figures]" && python scripts/make_figures.py`.
+Not a medical device; not clinical evidence.*
+
 ---
 
 ## چه چیزی را نشان می‌دهد؟ / What it demonstrates
